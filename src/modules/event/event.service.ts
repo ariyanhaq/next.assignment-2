@@ -88,9 +88,13 @@ const getSingleEvent = async (id: string) => {
     [event.organizer_id],
   );
 
+  const { created_at, updated_at, ...rest } = event;
+
   return {
-    ...event,
+    ...rest,
     organizer: organizerResult.rows[0],
+    created_at,
+    updated_at,
   };
 };
 
@@ -205,7 +209,7 @@ const deleteEvent = async (id: string, userId: number) => {
   }
   const existingRes = await pool.query(`SELECT organizer_id FROM events WHERE id = $1`, [eventId]);
   const existing = existingRes.rows[0];
-  
+
   if (!existing) throw new AppError(404, "Event not found");
   if (Number(existing.organizer_id) !== userId) throw new AppError(403, "Forbidden");
 
