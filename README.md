@@ -4,8 +4,9 @@ Event & Ticket Booking Platform backend built with TypeScript, Express 5, and Po
 
 ## Links
 
-- **Live Deployment:** `<YOUR_LIVE_DEPLOYMENT_URL>`
-- **Technical Interview Video:** `<YOUR_INTERVIEW_VIDEO_LINK>`
+- **Live Deployment:** https://assignment-2-jade-alpha.vercel.app
+- **GitHub Repository:** https://github.com/ariyanhaq/next.assignment-2
+- **Technical Interview Video:** https://youtu.be/UFnOWnLYeJc
 
 ## Tech Stack
 
@@ -19,8 +20,8 @@ Event & Ticket Booking Platform backend built with TypeScript, Express 5, and Po
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
-   cd assignment-2
+   git clone https://github.com/ariyanhaq/next.assignment-2.git
+   cd next.assignment-2
    npm install
    ```
 
